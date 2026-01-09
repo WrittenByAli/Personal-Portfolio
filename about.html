@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Ali — Web Developer. Crafting immersive digital experiences.">
+    <title>About | Muhammad Ali</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/about-style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="noise-overlay"></div>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">MA<span>.</span></a>
+            <div class="nav-links">
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="nav-cta">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="about-bento-grid">
+            
+            <div class="bento-card portrait-card reveal">
+                <div class="image-wrapper">
+                    <img src="pic.jpeg" alt="Muhammad Ali" class="main-photo">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+
+            <div class="bento-card bio-card reveal">
+                <span class="label-badge">The Story</span>
+                <h1>Architecting <span class="gradient-text">Digital Frontiers.</span></h1>
+                <p>I’m a Full-Stack Developer and UI Architect based in Pakistan. I specialize in building clean, intuitive digital experiences that turn complex problems into elegant, user-centric solutions.</p>
+                <div class="location" style="margin: 20px 0px;">
+                    <i data-lucide="map-pin"></i> Available for Global Remote Roles
+                </div>
+            </div>
+
+            <div class="bento-card tech-card reveal">
+                <h3 style="padding: 20px;">The Arsenal</h3>
+                <div class="tech-tags" id="tech-tags">
+                    </div>
+            </div>
+
+            <div class="bento-card metrics-card reveal">
+                <div class="metric-item">
+                    <span class="num" data-val="02">00</span>
+                    <span class="unit">Years Exp</span>
+                </div>
+                <div class="metric-item">
+                    <span class="num" data-val="30">00</span>
+                    <span class="unit">Projects</span>
+                </div>
+            </div>
+
+            <div class="bento-card connect-card reveal">
+                <h3>Professional Links</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/WrittenByAli" target="_blank" class="social-btn">
+                        <i data-lucide="github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="http://linkedin.com/in/muhammad-ali-b9261b209/" target="_blank" class="social-btn">
+                        <i data-lucide="linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>© 2026 Muhammad Ali</div>
+            <div>
+                <a href="https://github.com/WrittenByAli" target="_blank">GitHub</a> ·
+                <a href="http://linkedin.com/in/muhammad-ali-b9261b209/" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/about-logic.js"></script>
+</body>
+</html>

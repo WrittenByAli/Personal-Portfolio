@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Ali — Web Developer. Crafting immersive digital experiences.">
+    <title>Contact | Muhammad Ali</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/contact-style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="noise-overlay"></div>
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">MA<span>.</span></a>
+            <div class="nav-links">
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="nav-cta">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="contact-wrapper reveal">
+            <div class="contact-info">
+                <span class="label-badge">Let's Connect</span>
+                <h1>Direct <span class="gradient-text">Communication.</span></h1>
+                <p>I'm currently open to new projects. Choose your preferred platform to start a conversation.</p>
+                
+                <div class="direct-actions">
+                    <a href="https://wa.me/923488443670?text=Hi%20Ali,%20I%20saw%20your%20portfolio..." target="_blank" class="action-card whatsapp">
+                        <i data-lucide="message-circle"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Instant Message</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=m.ali.khawaja0@gmail.com&su=Project%20Inquiry" target="_blank" class="action-card gmail" id="gmail-link">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <h4 id="gmail-text">Gmail</h4>
+                            <p>m.ali.khawaja0@gmail.com</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="chatbot-container">
+                <div class="chat-header">
+                    <div class="status-dot"></div>
+                    <span>Ali's Assistant</span>
+                </div>
+                
+                <div class="chat-window" id="chat-window">
+                    <div class="bot-msg">Hi! I'm Ali's digital assistant. Try asking about 'skills', 'experience', or 'availability'!</div>
+                    <div id="typing-indicator" class="bot-msg typing-msg" style="display: none;">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Ask me something...">
+                    <button id="send-chat">➤</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>© 2026 Muhammad Ali</div>
+            <div>
+                <a href="https://github.com/WrittenByAli" target="_blank">GitHub</a> ·
+                <a href="http://linkedin.com/in/muhammad-ali-b9261b209/" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/chatbot.js"></script>
+</body>
+</html>

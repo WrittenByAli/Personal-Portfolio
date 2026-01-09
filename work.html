@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Ali — Web Developer. Crafting immersive digital experiences.">
+    <title>Muhammad Ali | Developer Portfolio</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/work-style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="noise-overlay"></div>
+    
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">MA<span>.</span></a>
+            <div class="nav-links">
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="nav-cta">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="profile-card reveal" id="github-profile">
+            <div class="loader">Initialising AliOG...</div>
+        </header>
+
+        <section class="work-section" id="projects">
+            <div class="section-header reveal">
+                <h2 class="section-title">Open Source <span class="glow-text-purple">Projects</span></h2>
+            </div>
+            <div class="work-grid" id="github-projects"></div>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>© 2026 Muhammad Ali</div>
+            <div>
+                <a href="https://github.com/WrittenByAli" target="_blank">GitHub</a> ·
+                <a href="http://linkedin.com/in/muhammad-ali-b9261b209/" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/github-fetch.js"></script>
+</body>
+</html>
